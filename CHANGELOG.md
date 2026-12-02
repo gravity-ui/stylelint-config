@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.0.1](https://github.com/gravity-ui/stylelint-config/compare/v5.0.0...v5.0.1) (2026-12-02)
+
+
+### chore
+
+* bump version ([7224bda](https://github.com/gravity-ui/stylelint-config/commit/7224bda94365f26ddbfe2cdc02892427fa08c420))
+
 ## [5.0.0](https://github.com/gravity-ui/stylelint-config/compare/v4.0.1...v5.0.0) (2025-05-15)
 
 
