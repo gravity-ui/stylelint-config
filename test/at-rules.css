@@ -1,0 +1,23 @@
+@media (min-wdth: 30rem) /* stylelint-disable-line media-feature-name-no-unknown -- The feature name should be min-width. */ {
+    .unknown-feature {
+        display: block;
+    }
+}
+
+@media (-webkit-min-device-pixel-ratio: 2) /* stylelint-disable-line media-feature-name-no-vendor-prefix -- Use the standard resolution feature. */ {
+    .prefixed-feature {
+        display: grid;
+    }
+}
+/* stylelint-disable-next-line at-rule-empty-line-before -- Adjacent media blocks need an empty line. */
+@media (width > 40rem) {
+    .adjacent {
+        display: grid;
+    }
+}
+
+@-webkit-keyframes fade /* stylelint-disable-line at-rule-no-vendor-prefix -- The standard at-rule is @keyframes. */ {
+    to {
+        opacity: 0;
+    }
+}

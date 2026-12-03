@@ -1,0 +1,24 @@
+:root {
+    --panel-name: SidebarPanel;
+}
+
+.sidebar {
+    container: SidebarPanel / inline-size;
+    anchor-name: --SidebarAnchor;
+    scroll-timeline: --SidebarScroll block;
+    view-transition-name: SidebarPanel;
+}
+
+.panel {
+    left: anchor(--SidebarAnchor right);
+
+    container-name: var(--panel-name);
+
+    animation-timeline: --SidebarScroll;
+}
+
+@container SidebarPanel (width > 30rem) {
+    .panel {
+        display: grid;
+    }
+}

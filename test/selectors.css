@@ -1,0 +1,27 @@
+a:hovr /* stylelint-disable-line selector-pseudo-class-no-unknown -- The pseudo-class should be :hover. */ {
+    color: #777;
+}
+
+a::befor /* stylelint-disable-line selector-pseudo-element-no-unknown -- The pseudo-element should be ::before. */ {
+    content: '';
+}
+
+buton /* stylelint-disable-line selector-type-no-unknown -- The element type should be button. */ {
+    display: inline-block;
+}
+
+#parent #child /* stylelint-disable-line selector-max-id -- There is a limit of one ID per selector. */ {
+    display: block;
+}
+
+input::-webkit-input-placeholder /* stylelint-disable-line selector-no-vendor-prefix -- The standard selector is ::placeholder. */ {
+    color: #777;
+}
+
+DIV /* stylelint-disable-line selector-type-case -- HTML type selectors use lowercase. */ {
+    display: block;
+}
+/* stylelint-disable-next-line rule-empty-line-before -- Adjacent style rules need an empty line. */
+.adjacent {
+    display: grid;
+}
