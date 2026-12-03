@@ -38,7 +38,7 @@
     "lint:styles": "stylelint '**/*.{css,scss}' --report-needless-disables",
     "lint:other": "npm run prettier -- --check",
     "prettier": "prettier '**/*.{js,md,yaml,yml,json}'",
-    "test": "echo \"Error: no test specified\" && exit 0"
+    "test": "npm run lint:styles"
   },
   "dependencies": {
     "@stylistic/stylelint-plugin": "^6.0.1",

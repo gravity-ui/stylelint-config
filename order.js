@@ -83,6 +83,8 @@ export default {
                     'column-gap',
                     'row-gap',
                     'container',
+                    'container-name',
+                    'container-type',
                 ],
             },
             {

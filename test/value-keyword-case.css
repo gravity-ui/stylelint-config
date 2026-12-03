@@ -10,9 +10,9 @@
 }
 
 .panel {
-    container-name: var(--panel-name);
-
     left: anchor(--SidebarAnchor right);
+
+    container-name: var(--panel-name);
 
     animation-timeline: --SidebarScroll;
 }
