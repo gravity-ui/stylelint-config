@@ -1,0 +1,87 @@
+.hex-color {
+    /* stylelint-disable-next-line color-no-invalid-hex -- A two-digit hex color is invalid. */
+    color: #12;
+}
+
+.font-stack {
+    /* stylelint-disable-next-line font-family-no-duplicate-names -- The same fallback font appears twice. */
+    font-family: Arial, Arial, sans-serif;
+}
+
+.calc-spacing {
+    /* prettier-ignore */
+    width: calc(100%-1rem); /* stylelint-disable-line function-calc-no-unspaced-operator -- Subtraction needs spaces on both sides. */
+}
+
+.gradient {
+    /* stylelint-disable-next-line function-linear-gradient-no-nonstandard-direction -- A keyword direction needs "to". */
+    background: linear-gradient(top, #fff, #000);
+}
+
+.text::before {
+    /* stylelint-disable-next-line string-no-newline -- The string contains an unescaped newline. */
+    content: 'first
+second';
+}
+
+.unit {
+    /* stylelint-disable-next-line unit-no-unknown -- The unit should be px. */
+    width: 10pixel;
+}
+
+.shorthand-values {
+    /* stylelint-disable-next-line shorthand-property-no-redundant-values -- One zero sets all four margins. */
+    margin: 0 0;
+}
+
+.property-name {
+    /* stylelint-disable-next-line property-no-unknown -- The property name should be color. */
+    colour: #fff;
+}
+
+.longhands {
+    /* stylelint-disable-next-line declaration-block-no-redundant-longhand-properties -- All four margins can use one shorthand. */
+    margin-top: 1rem;
+    margin-right: 1rem;
+    margin-bottom: 1rem;
+    margin-left: 1rem;
+}
+
+.shorthand-override {
+    text-decoration-line: underline;
+
+    /* stylelint-disable-next-line declaration-block-no-shorthand-property-overrides -- The shorthand resets the earlier decoration line. */
+    text-decoration: none;
+}
+
+.named-color {
+    /* stylelint-disable-next-line color-named -- The config disallows named colors. */
+    color: red;
+}
+
+.prefixed-value {
+    /* stylelint-disable-next-line value-no-vendor-prefix -- The standard display value is flex. */
+    display: -webkit-flex;
+}
+
+.prefixed-property {
+    /* stylelint-disable-next-line property-no-vendor-prefix -- Transform has a standard unprefixed form. */
+    -webkit-transform: translateX(0);
+}
+
+.important {
+    /* stylelint-disable-next-line declaration-no-important -- The config disallows !important. */
+    color: #fff !important;
+}
+
+/* prettier-ignore */
+
+.single-line { opacity: 1; color: #fff; } /* stylelint-disable-line @stylistic/scss/declaration-block-single-line-max-declarations -- One line may contain only one declaration. */
+
+.keyword-case {
+    /* stylelint-disable-next-line value-keyword-case -- Ordinary CSS keywords use lowercase. */
+    display: GRID;
+
+    /* stylelint-disable-next-line value-keyword-case -- The SVG keyword preserves camel case. */
+    color: currentcolor;
+}

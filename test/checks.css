@@ -1,0 +1,42 @@
+@include background; /* stylelint-disable-line at-rule-no-unknown -- Sass directives are invalid in CSS. */
+
+/* stylelint-disable-next-line no-invalid-double-slash-comments -- CSS rejects single-line comments. */
+// Test a Sass-style comment in CSS.
+.comment-case {
+    display: grid;
+}
+
+.duplicate {
+    /* stylelint-disable-next-line declaration-block-no-duplicate-properties -- Identical declarations are still duplicates. */
+    height: 100vh;
+    height: 100vh;
+}
+
+.nested-order {
+    & {
+        color: #a00;
+    }
+
+    /* stylelint-disable-next-line order/order -- Declarations should precede nested rules. */
+    color: #070;
+}
+
+.animation-order {
+    animation-timeline: view();
+    /* stylelint-disable-next-line order/properties-order -- The timeline should follow the other animation properties. */
+    animation-direction: reverse;
+}
+
+.container-order {
+    container: layout / inline-size;
+    /* stylelint-disable-next-line order/properties-order -- Container should follow display. */
+    display: grid;
+}
+
+.wrap-order {
+    overflow-wrap: anywhere;
+    /* stylelint-disable-next-line order/properties-order -- Overflow wrapping should follow text overflow. */
+    text-overflow: ellipsis;
+}
+
+.formatting { display: grid; } /* stylelint-disable-line prettier/prettier -- The Prettier preset expands this rule onto multiple lines. */

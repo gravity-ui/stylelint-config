@@ -1,0 +1,17 @@
+@use 'sass:math';
+
+$background: #fff;
+$spacing: 8px;
+
+@mixin background {
+    background: $background;
+}
+
+.test {
+    // SCSS supports single-line comments.
+    padding: math.div($spacing, 2);
+
+    @include background;
+}
+
+@incldue background; /* stylelint-disable-line scss/at-rule-no-unknown -- A misspelled Sass directive is still an error. */
