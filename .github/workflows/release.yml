@@ -12,7 +12,14 @@ jobs:
       contents: read
       id-token: write
     steps:
-      - uses: gravity-ui/release-action@v2
+      - name: Generate token
+        id: generate-token
+        uses: actions/create-github-app-token@v3
         with:
-          github-token: ${{ secrets.GRAVITY_UI_BOT_GITHUB_TOKEN }}
+          client-id: ${{ secrets.GRAVITY_UI_APP_CLIENT_ID }}
+          private-key: ${{ secrets.GRAVITY_UI_APP_PRIVATE_KEY }}
+      - name: Release
+        uses: gravity-ui/release-action@v2
+        with:
+          github-token: ${{ steps.generate-token.outputs.token }}
           node-version: 24

@@ -1,0 +1,43 @@
+@import './animations.css';
+
+@property --highlight-opacity {
+    syntax: '<number>';
+    inherits: false;
+    initial-value: 0.5;
+}
+
+@layer components {
+    .stack > * + * {
+        margin-block-start: 1rem;
+    }
+
+    .layout {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        container: Layout / inline-size;
+    }
+
+    .layout:has(> .card) .card {
+        display: grid;
+        grid-template-columns: subgrid;
+
+        aspect-ratio: 16 / 9;
+        min-height: 100vh;
+        min-height: 100dvh;
+
+        overflow-wrap: anywhere;
+
+        color: #777;
+        color: oklch(55% 0.1 240);
+
+        animation: reveal 200ms linear;
+        animation-timeline: view();
+    }
+}
+
+@scope (.layout) {
+    .highlight {
+        opacity: var(--highlight-opacity);
+        color: light-dark(#333, #ddd);
+    }
+}
