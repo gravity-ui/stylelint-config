@@ -1,5 +1,16 @@
 # Changelog
 
+## [6.0.0](https://github.com/gravity-ui/stylelint-config/compare/v5.0.1...v6.0.0) (2026-12-08)
+
+
+### ⚠ BREAKING CHANGES
+
+* release v6 ([#23](https://github.com/gravity-ui/stylelint-config/issues/23))
+
+### Features
+
+* release v6 ([#23](https://github.com/gravity-ui/stylelint-config/issues/23)) ([0362db6](https://github.com/gravity-ui/stylelint-config/commit/0362db671a1f7f5252a7bbc390404bbd8256dcb5))
+
 ## [5.0.1](https://github.com/gravity-ui/stylelint-config/compare/v5.0.0...v5.0.1) (2026-12-02)
 
 
